@@ -170,7 +170,7 @@ static const Key keys[] = {
     /* app launcher */
 	{ MODKEY,                    XKB_KEY_d,           spawn,            {.v = menucmd} },
 	{ MODKEY,                    XKB_KEY_Return,      spawn,            {.v = termcmd} },
-	{ MODKEY,                    XKB_KEY_w,           spawn,            SHCMD("google-chrome") },
+	{ MODKEY,                    XKB_KEY_w,           spawn,            SHCMD("librewolf") },
 	{ MODKEY,                    XKB_KEY_F12,         spawn,            SHCMD("foot pulsemixer") },
 
 
